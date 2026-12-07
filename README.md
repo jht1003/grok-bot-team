@@ -10,6 +10,8 @@ Live output:
 - YouTube: https://www.youtube.com/@jht1003
 - TikTok: https://www.tiktok.com/@dr.talley
 
+Scale: the team runs every day and used 95.3% of my Grok Bot Super plan's weekly limit in the week ending Dec 5, 2026, mostly on the X news desk and the Shorts/TikTok studio. TikTok @dr.talley has about 37.5K followers, and I'm pointing them to X with a weekly build log.
+
 ## What is in this repo
 
 | Path | Status | What it is |
