@@ -47,6 +47,15 @@ Three public-facing agents do most of the visible work:
 
 I also run other personal agents that are not documented here.
 
+## Mobile app build
+
+I am also building a mobile app with my Grok Bot team. These notes cover how the work gets done, not what the app does. The app and its code stay private.
+
+- **Scoping and direction.** A Grok Bot scoped the work and directed Grok Build cloud coding agents, starting Dec 13, 2026 at about 7 PM ET.
+- **First build.** A first working build ran on my iPhone in Expo Go that same evening.
+- **Pull requests.** All work goes through pull requests in a private GitHub repo. Each change is checked with automated tests (type checks, unit tests, and lint) before I review it. I approve every merge myself.
+- **Progress.** PR #1, a rebrand, was merged Dec 14, 2026, and PR #2 was merged Dec 15, 2026.
+
 ## Template 1: morning brief
 
 Paste this into a Grok Bot and connect only the sources you are willing to have summarized.
