@@ -17,12 +17,12 @@ Scale: the team runs every day and used 95.3% of my Grok Bot Super plan's weekly
 | Path | Status | What it is |
 | --- | --- | --- |
 | `README.md` | In this draft | How the morning brief and content bots work, plus the first templates |
-| `templates/morning-brief.md` | Planned by Dec 26, 2026 | Standalone copy of the morning-brief prompt |
-| `templates/x-content-bot.md` | Planned by Dec 26, 2026 | Standalone copy of the X content-bot playbook |
-| `templates/video-studio.md` | Planned by Dec 26, 2026 | Standalone copy of the Shorts and TikTok studio playbook |
+| `templates/morning-brief.md` | Added Dec 23, 2026 | Standalone copy of the morning-brief prompt |
+| `templates/x-content-bot.md` | Added Dec 23, 2026 | Standalone copy of the X content-bot playbook |
+| `templates/video-studio.md` | Added Dec 23, 2026 | Standalone copy of the Shorts and TikTok studio playbook |
 | `templates/bot-directory.md` | Planned by Jan 5, 2027 | A short directory template other people can adapt |
 
-Until those files are split out, use the templates in this README. Copy them into your own Grok Bot. Do not paste secrets, personal records, or anything you would not post in public.
+The three standalone templates are in the templates folder. The same templates are also included below. Copy them into your own Grok Bot. Do not paste secrets, personal records, or anything you would not post in public.
 
 ## Privacy rule for this repo
 
@@ -119,7 +119,7 @@ Keep the work reusable: one short, then a platform-specific caption for YouTube 
 
 ## Build log
 
-I will post a public weekly build log on X, starting the week of Dec 16, 2026, and link it here as entries land. First templates are due in this repo by Dec 26, 2026. A bot-directory template and a short write-up of the full public setup are due by Jan 5, 2027.
+I will post a public weekly build log on X, starting the week of Dec 16, 2026, and link it here as entries land. The first templates were added to this repo on Dec 23, 2026. A bot-directory template and a short write-up of the full public setup are due by Jan 5, 2027.
 
 ## License
 
